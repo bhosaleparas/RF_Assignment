@@ -1,0 +1,79 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      padding: 40px;
+    }
+
+      .container{
+        border:#0f5ed5 ;
+      }
+    .row {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+      align-items: center;
+    }
+
+    .addres{
+      width: 500px;
+    }
+
+    .field {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .row2{
+      width: 600px;
+      justify-content: space-evenly;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="date"] {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="date"]:focus {
+      border-color: #007bff;
+    }
+
+    .check {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 22px; /* aligns with date field */
+    }
+
+    .btns {
+      display: flex;
+      justify-content: flex-end;
+      gap: 15px;
+    }
+
+    button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .submit { background: #0e9a21; color: #fff; }
+    .cancel { background: #dc3545; color: #fff; }
+    .reset { background: #6c757d; color: #fff; }
+    .list { background: #0483f3; color: #fff; }
+
+    .submit:hover { background: #565e64; }
+    .cancel:hover { background: #565e64; }
+    .reset:hover { background: #565e64; }
+    .list:hover{background:#565e64 ;}
