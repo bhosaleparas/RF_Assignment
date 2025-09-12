@@ -62,7 +62,7 @@
                     <td>
                         <a href="" style="margin-right: 10px; color:rgb(73, 70, 70)"><i class="fa-solid fa-eye"></i></a>
                         <a href="{% url 'edit_data' student.id %}" style="margin-right: 10px; color:rgb(73, 70, 70)"> <i class="fa-solid fa-pen"></i></a>
-                        <a href="" style="margin-right: 10px; color:rgb(73, 70, 70)"><i class="fa-solid fa-trash"></i></a>
+                        <a href="{% url 'delete_student' student.id %}" style="margin-right: 10px; color:rgb(73, 70, 70)"><i class="fa-solid fa-trash"></i></a>
                         
                     </td>
                     <td>{{ student.student_name }}</td>
