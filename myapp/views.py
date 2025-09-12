@@ -66,20 +66,3 @@ def delete_student(request, id):
 
 
 
-def my_api(request):
-    if request.method == "GET":
-        return JsonResponse({"message": "This is a GET request"})
-
-    elif request.method == "POST":
-        data = json.loads(request.body)
-        return JsonResponse({"message": "Data received", "data": data})
-
-    elif request.method == "PUT":
-        data = json.loads(request.body)
-        return JsonResponse({"message": "Data updated", "data": data})
-
-    elif request.method == "DELETE":
-        return JsonResponse({"message": "Resource deleted"})
-
-    else:
-        return JsonResponse({"error": "Method not allowed"}, status=405)
